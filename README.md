@@ -8,7 +8,7 @@ A two-dimensional gravity workbench. Drag a velocity vector, change the mass of 
 
 ## Try it
 
-- Start the binary or triangular system and press **Run**. Pause to edit the selected body's mass and velocity. Click a body to follow it, or enable **Track body** after choosing its number.
+- Start the binary or triangular system and press **Run**. Pause to edit the selected body's mass and velocity. Select a body by clicking it or choosing its number, then enable **Track body** to centre the view on it.
 - Drag through empty space to launch a new particle. The arrow shows the velocity vector. **Fit** brings the bodies into view. **Barycentre** subtracts their centre of mass and bulk velocity.
 - Step once, reverse time and step once more. Export the state as JSON, a PNG or a CSV with the next 385 samples per body, starting at the present.
 
