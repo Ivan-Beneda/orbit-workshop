@@ -3,7 +3,8 @@
   "version": "1.0.0",
   "private": true,
   "description": "A gravity sandbox with projected trajectories and energy diagnostics",
-  "author": "Ivan Beneda",
+  "homepage": "https://ivan-beneda.vezen.chatgpt.site/?p=orbit-workshop",
+  "repository": "github:Ivan-Beneda/orbit-workshop",
   "type": "module",
   "engines": {
     "node": ">=24"
